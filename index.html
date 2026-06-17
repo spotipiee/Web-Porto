@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Fajar Ilhami</title>
+    <!-- Import Premium Fonts: Poppins untuk Heading, Inter untuk Teks -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Tombol Dark Mode -->
+    <div class="theme-switch-wrapper">
+        <span class="theme-text">☀️ Terang</span>
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+        </label>
+        <span class="theme-text">🌙 Gelap</span>
+    </div>
+
+    <div class="hero-section">
+        <div class="left-col">
+            <div class="image-wrapper">
+                <img src="Profile.png" alt="Foto Profil Fajar Ilhami" class="profile-img">
+            </div>
+        </div>
+        <div class="right-col">
+            <h1>Hallo</h1>
+            <h2>A Bit About Me</h2>
+            <p>
+                Saya adalah mahasiswa S1 Teknik Informatika di Universitas Pamulang dengan rekam jejak operasional di bidang administrasi. Memiliki kemampuan manajemen waktu yang teruji untuk menyeimbangkan tanggung jawab akademis dan profesional. Dengan fokus pada pengembangan perangkat lunak, saya berkomitmen untuk menghadirkan solusi teknologi yang efisien serta memberikan kontribusi optimal di lingkungan kerja yang dinamis.
+            </p>
+
+            <div class="buttons">
+                <button class="circle-btn resume-btn" onclick="showSection('resume')">Resume</button>
+                <button class="circle-btn projects-btn" onclick="showSection('projects')">Projects</button>
+                <button class="circle-btn contact-btn" onclick="showSection('contact')">Contact</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-container">
+        <!-- Section Resume -->
+        <div id="resume" class="content-section">
+            <h2>Resume</h2>
+            <hr>
+            <h3>Pendidikan</h3>
+            <p><strong>Universitas Pamulang</strong> - S1 Teknik Informatika (IPK: 3.50)<br><span class="text-muted">2022 - Sekarang</span></p>
+            
+            <h3>Pengalaman Kerja</h3>
+            <ul class="timeline-list">
+                <li><strong>Admin</strong> - PT. Surya Jaya Motor <span class="badge">Juli 2025 - Now</span></li>
+                <li><strong>Crew Kitchen</strong> - PT. Kangen Nusantara <span class="badge">Juli 2024 - Maret 2025</span></li>
+                <li><strong>Administration Staff</strong> - PT. Tolis Jaya <span class="badge">Mei 2023 - Mei 2024</span></li>
+                <li><strong>Quality Control</strong> - PT. Indoplas Footwear Indonesia <span class="badge">Maret 2020 - Agustus 2022</span></li>
+            </ul>
+
+            <h3>Sertifikasi & Keahlian</h3>
+            <ul class="timeline-list">
+                <li><strong>Sertifikasi:</strong> Computer Operator Assistant (Lembaga Penerbit BNSP, 2023-2026)</li>
+                <li><strong>Hard Skill:</strong> Microsoft Office & SpreadSheet, Media social management & Basic Editing</li>
+                <li><strong>Soft Skill:</strong> Bekerja dengan Tim/Individu, Manajemen Waktu dan Tanggung Jawab</li>
+            </ul>
+        </div>
+
+        <!-- Section Projects -->
+        <div id="projects" class="content-section">
+            <h2>Projects</h2>
+            <hr>
+            
+            <!-- Menggunakan Grid Card -->
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="spp.jpeg" alt="Aplikasi Web SPP">
+                        <div class="overlay"><span>Lihat Detail</span></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Aplikasi Web SPP</h3>
+                        <p>Membangun aplikasi manajemen pembayaran komprehensif dengan role-based access control dan modul riwayat pembayaran.</p>
+                        <div class="tech-tags">
+                            <span>Web App</span>
+                            <span>Database</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="tracker.jpeg" alt="Monitoring Spending Tracker">
+                        <div class="overlay"><span>Lihat Detail</span></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Monitoring Spending Tracker</h3>
+                        <p>Sistem pelacakan dan pemantauan pengeluaran menggunakan Spreadsheet untuk manajemen keuangan yang lebih terstruktur dan efisien.</p>
+                        <div class="tech-tags">
+                            <span>Spreadsheet</span>
+                            <span>Data Analytics</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Section Contact -->
+<div id="contact" class="content-section">
+            <h2>Contact</h2>
+            <hr>
+            <div class="contact-grid">
+               <p>
+    <strong>Email:</strong><br>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fajarilhami72.fi@gmail.com" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       style="display: inline-block; cursor: pointer; color: #72cfca; text-decoration: underline; position: relative; z-index: 999;">
+       fajarilhami72.fi@gmail.com
+    </a>
+</p>
+                <p><strong>WhatsApp:</strong><br> <a href="https://wa.me/6282214677025" target="_blank" class="contact-link">+62 822 1467 7025</a></p>
+                <p><strong>LinkedIn:</strong><br> <a href="https://www.linkedin.com/in/fajarilhamii/" target="_blank" class="contact-link">Fajar Ilhami</a></p>
+                <p><strong>Instagram:</strong><br> <a href="https://www.instagram.com/fajarilhamii/" target="_blank" class="contact-link">@fajarilhamii</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
